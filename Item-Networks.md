@@ -3,7 +3,7 @@
 ### Tubes
 Tubes are your medium for the transportation of items, they follow some simple rules.
 * Items in tubes will always go to the closest possible exit.
-* After all possible exits have been exhausted by an item, it will start from square one and begin trying to find a new exit
+* After all possible exits have been exhausted by an item, it will start from square one and begin trying to find a new exit.
 * If there's nowhere for an item to go, it will return to its entry point and cause a jam.
 * If a tube is colored, only items of that color or no color can enter it.
 
